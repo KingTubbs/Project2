@@ -2582,17 +2582,29 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 302698602}
     m_Modifications:
+    - target: {fileID: 5359713190940459062, guid: 420cbf599745c504984135b7a5875ba3, type: 3}
+      propertyPath: supplies
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5359713190940459062, guid: 420cbf599745c504984135b7a5875ba3, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5359713190940459062, guid: 420cbf599745c504984135b7a5875ba3, type: 3}
+      propertyPath: standSprite
+      value: 
+      objectReference: {fileID: 6056280893188630686}
     - target: {fileID: 5668364476279154523, guid: 420cbf599745c504984135b7a5875ba3, type: 3}
       propertyPath: m_Name
       value: PlayerObject
       objectReference: {fileID: 0}
     - target: {fileID: 5723253051362830329, guid: 420cbf599745c504984135b7a5875ba3, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 1.2809697
+      value: 1.599
       objectReference: {fileID: 0}
     - target: {fileID: 5723253051362830329, guid: 420cbf599745c504984135b7a5875ba3, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.0623097
+      value: 0.563
       objectReference: {fileID: 0}
     - target: {fileID: 5723253051362830329, guid: 420cbf599745c504984135b7a5875ba3, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2629,33 +2641,18 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 5668364476279154523, guid: 420cbf599745c504984135b7a5875ba3, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 6056280893188630688}
+    m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 420cbf599745c504984135b7a5875ba3, type: 3}
 --- !u!4 &6056280893188630680 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5723253051362830329, guid: 420cbf599745c504984135b7a5875ba3, type: 3}
   m_PrefabInstance: {fileID: 6056280893188630679}
   m_PrefabAsset: {fileID: 0}
---- !u!1 &6056280893188630682 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 5668364476279154523, guid: 420cbf599745c504984135b7a5875ba3, type: 3}
+--- !u!212 &6056280893188630686 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 415001017519378021, guid: 420cbf599745c504984135b7a5875ba3, type: 3}
   m_PrefabInstance: {fileID: 6056280893188630679}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &6056280893188630688
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6056280893188630682}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: da1202b90b2e30949aaf0c2f422b9822, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
 --- !u!1001 &6506377489013473787
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2664,10 +2661,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1771108237}
     m_Modifications:
-    - target: {fileID: 527329024840613258, guid: 1b870851f60503b4e8f819c0b0eb73e1, type: 3}
-      propertyPath: m_TagString
-      value: Rim
-      objectReference: {fileID: 0}
     - target: {fileID: 1997897225588313765, guid: 1b870851f60503b4e8f819c0b0eb73e1, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.55
@@ -2711,18 +2704,6 @@ PrefabInstance:
     - target: {fileID: 3437763492154468804, guid: 1b870851f60503b4e8f819c0b0eb73e1, type: 3}
       propertyPath: m_Name
       value: GoalObject
-      objectReference: {fileID: 0}
-    - target: {fileID: 4012412733176529888, guid: 1b870851f60503b4e8f819c0b0eb73e1, type: 3}
-      propertyPath: m_TagString
-      value: Rim
-      objectReference: {fileID: 0}
-    - target: {fileID: 6094061404800013214, guid: 1b870851f60503b4e8f819c0b0eb73e1, type: 3}
-      propertyPath: m_TagString
-      value: Rim
-      objectReference: {fileID: 0}
-    - target: {fileID: 9137634632160251769, guid: 1b870851f60503b4e8f819c0b0eb73e1, type: 3}
-      propertyPath: m_TagString
-      value: Rim
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

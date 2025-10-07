@@ -194,6 +194,7 @@ GameObject:
   - component: {fileID: 155578568210973062}
   - component: {fileID: 1518805797363166685}
   - component: {fileID: 2702986345047599045}
+  - component: {fileID: 5359713190940459062}
   m_Layer: 0
   m_Name: PlayerObject
   m_TagString: Untagged
@@ -364,3 +365,27 @@ MonoBehaviour:
   maxSpeed: 5
   rotationSpeed: 100
   rb: {fileID: 0}
+--- !u!114 &5359713190940459062
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5668364476279154523}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: da1202b90b2e30949aaf0c2f422b9822, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  hotDogStandSprites:
+  - {fileID: 4047012039826940426, guid: 9436350abdedbab4b8e7efb51f793569, type: 3}
+  - {fileID: 7353997539029281505, guid: 794c040967256a4419e30e44b16f2f3b, type: 3}
+  - {fileID: 7999694103194691788, guid: e013e612153fa114bb099b8658858489, type: 3}
+  - {fileID: 6249173545124706652, guid: ea09f8ff67010be48a494af17b67e0e3, type: 3}
+  - {fileID: -3030942406193645238, guid: e8e7ed9f516e80042a94eb840f81d944, type: 3}
+  - {fileID: -2141096314230872241, guid: 7d7e92b7d660f7248a9c25176a281752, type: 3}
+  - {fileID: 6321638156388012058, guid: 7de3b2b661b5b924ba9189fe79a38a0f, type: 3}
+  - {fileID: -6909688394353491925, guid: 79817ed8bd0c13546a66c3d340dc422f, type: 3}
+  hotDogStandParkSprite: {fileID: 3235589478881371918, guid: d630d71d4e639784db427b98f793397b, type: 3}
+  supplies: 0
+  maxSupplies: 7

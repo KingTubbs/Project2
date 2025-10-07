@@ -1,24 +1,44 @@
+using TMPro;
 using UnityEngine;
 
 public class PlayerCollision : MonoBehaviour
 {
+    public SpriteRenderer standSprite;
 
+    public TMP_Text supplyText;
     private bool touchingGoal;
     private bool touchingRim;
+
+    public Sprite[] hotDogStandSprites;
+    public Sprite hotDogStandParkSprite;
+
+    public int supplies = 0;
+    public int maxSupplies = 7;
+
+    private SpriteRenderer spriteRenderer;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         touchingGoal = false;
         touchingRim = false;
+
+        spriteRenderer = GetComponent<SpriteRenderer>();
     }
 
     // Update is called once per frame
     void Update()
     {
+
+        UpdateStandSprite();
+        supplyText.text = $"Supplies: {supplies}/7";
+
         if (touchingGoal && !touchingRim)
         {
             Debug.Log("inside goal");
         }
+
+
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
@@ -33,8 +53,10 @@ public class PlayerCollision : MonoBehaviour
     {
         if (other.CompareTag("Pickup"))
         {
-            Debug.Log("Picked up item!");
+            supplies++;
+            Debug.Log("Supplies:" + supplies);
             Destroy(other.gameObject);
+
         }
 
         if (other.CompareTag("Goal"))
@@ -59,6 +81,14 @@ public class PlayerCollision : MonoBehaviour
         {
             touchingRim = false;
         }
+    }
+
+    
+    
+    void UpdateStandSprite()
+    {
+        int index = Mathf.Clamp(supplies, 0, maxSupplies);
+        standSprite.sprite = hotDogStandSprites[index];
     }
 
 }
