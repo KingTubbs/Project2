@@ -107,7 +107,8 @@ public class PlayerCollision : MonoBehaviour
 
     public void NextLevel()
     {
-    Debug.Log("Next Level");
-    // SceneManager.LoadScene(nextSceneName);
+        Debug.Log("Next Level");
+        int nextSceneIndex = SceneManager.GetActiveScene().buildIndex + 1;
+        SceneManager.LoadScene(nextSceneIndex);
     }
 }
