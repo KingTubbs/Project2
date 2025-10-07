@@ -1,9 +1,12 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 public class PlayerCollision : MonoBehaviour
 {
     public SpriteRenderer standSprite;
+    public GameObject nextLevelButton;
 
     public TMP_Text supplyText;
     private bool touchingGoal;
@@ -31,11 +34,21 @@ public class PlayerCollision : MonoBehaviour
     {
 
         UpdateStandSprite();
+        Debug.Log($"Text being set to: Supplies: {supplies}/7");
         supplyText.text = $"Supplies: {supplies}/7";
+        if (supplyText == null)
+        {
+            Debug.LogWarning("SupplyText is not assigned!");
+        }
 
         if (touchingGoal && !touchingRim)
         {
             Debug.Log("inside goal");
+            nextLevelButton.SetActive(true);
+        }
+        else
+        {
+            nextLevelButton.SetActive(false);
         }
 
 
@@ -83,12 +96,18 @@ public class PlayerCollision : MonoBehaviour
         }
     }
 
-    
-    
+
+
     void UpdateStandSprite()
     {
         int index = Mathf.Clamp(supplies, 0, maxSupplies);
         standSprite.sprite = hotDogStandSprites[index];
     }
 
+
+    public void NextLevel()
+    {
+    Debug.Log("Next Level");
+    // SceneManager.LoadScene(nextSceneName);
+    }
 }
