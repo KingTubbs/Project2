@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 1726371282508729556}
   - component: {fileID: 1623632813510079525}
   - component: {fileID: -3317521323755818977}
+  - component: {fileID: -8182771877403441414}
   m_Layer: 0
   m_Name: PersonObject
   m_TagString: Obstacle
@@ -104,7 +105,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 0.5
+  m_Mass: 1
   m_LinearDamping: 5
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -155,3 +156,15 @@ CircleCollider2D:
   m_CompositeOrder: 0
   m_Offset: {x: 0, y: 0}
   m_Radius: 0.49999997
+--- !u!114 &-8182771877403441414
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7800148130464764921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eee40b54776b6024a8e29258f9363c91, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ColorScript

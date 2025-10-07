@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3809631208777603382}
   - component: {fileID: 1556843211594854945}
+  - component: {fileID: 2759216732699764974}
   m_Layer: 0
   m_Name: Car (1)_0
   m_TagString: Untagged
@@ -90,6 +91,18 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &2759216732699764974
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 859726012429664975}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eee40b54776b6024a8e29258f9363c91, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ColorScript
 --- !u!1 &6944285064336899121
 GameObject:
   m_ObjectHideFlags: 0
@@ -191,11 +204,11 @@ Rigidbody2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6944285064336899121}
-  m_BodyType: 0
+  m_BodyType: 2
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 10
+  m_Mass: 100
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0

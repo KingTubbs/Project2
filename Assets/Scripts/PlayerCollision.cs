@@ -2,11 +2,14 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
+using System.Collections;
 
 public class PlayerCollision : MonoBehaviour
 {
     public SpriteRenderer standSprite;
     public GameObject nextLevelButton;
+
+    public ParticleSystem explosionEffect;
 
     public TMP_Text supplyText;
     private bool touchingGoal;
@@ -17,6 +20,11 @@ public class PlayerCollision : MonoBehaviour
 
     public int supplies = 0;
     public int maxSupplies = 7;
+
+    public float collisionCooldown = 1f;
+
+    private bool canLoseSupplies = true;
+
 
     private SpriteRenderer spriteRenderer;
 
@@ -56,9 +64,20 @@ public class PlayerCollision : MonoBehaviour
 
     private void OnCollisionEnter2D(Collision2D collision)
     {
-        if (collision.gameObject.CompareTag("Obstacle"))
+        if (collision.gameObject.CompareTag("Obstacle") && canLoseSupplies)
         {
             Debug.Log("hit obstacle");
+            supplies = Mathf.Max(supplies - 1, 0);
+
+            if (explosionEffect != null)
+            {
+                explosionEffect.Play();
+            }
+
+            StartCoroutine(SupplyLossCooldown());
+            //starts the cooldown process
+            //IEnumerator used for coroutines, 
+            // basically lets you do stop and go functions without freezing your game
         }
     }
 
@@ -111,4 +130,11 @@ public class PlayerCollision : MonoBehaviour
         int nextSceneIndex = SceneManager.GetActiveScene().buildIndex + 1;
         SceneManager.LoadScene(nextSceneIndex);
     }
+
+    private IEnumerator SupplyLossCooldown()
+        {
+            canLoseSupplies = false;
+            yield return new WaitForSeconds(collisionCooldown);
+            canLoseSupplies = true;
+        }
 }
