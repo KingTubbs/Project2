@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 1623632813510079525}
   - component: {fileID: -3317521323755818977}
   - component: {fileID: -8182771877403441414}
+  - component: {fileID: -8652769835299902357}
   m_Layer: 0
   m_Name: PersonObject
   m_TagString: Obstacle
@@ -168,3 +169,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: eee40b54776b6024a8e29258f9363c91, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ColorScript
+--- !u!114 &-8652769835299902357
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7800148130464764921}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a68780b9b665ac848ba67a1cbdcfc3a9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::patrolScript
+  moveDistance: 0
+  moveSpeed: 0

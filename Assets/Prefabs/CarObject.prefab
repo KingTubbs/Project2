@@ -115,6 +115,7 @@ GameObject:
   - component: {fileID: 8530586126294710379}
   - component: {fileID: -5072268018097358703}
   - component: {fileID: -4472602058575330042}
+  - component: {fileID: 3590404107467238345}
   m_Layer: 0
   m_Name: CarObject
   m_TagString: Obstacle
@@ -269,3 +270,17 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &3590404107467238345
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6944285064336899121}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a68780b9b665ac848ba67a1cbdcfc3a9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  moveDistance: 0
+  moveSpeed: 0
