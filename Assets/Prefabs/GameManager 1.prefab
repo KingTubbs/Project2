@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &881746266501223377
+--- !u!1 &9115114328488873834
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,23 +8,23 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 3963663469832529005}
-  - component: {fileID: 65053796987883075}
-  - component: {fileID: 4133200160203346874}
+  - component: {fileID: 4240703873777412531}
+  - component: {fileID: 9222136339649724649}
+  - component: {fileID: 4158630730754205609}
   m_Layer: 0
-  m_Name: GameManager
+  m_Name: GameManager 1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!4 &3963663469832529005
+--- !u!4 &4240703873777412531
 Transform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 881746266501223377}
+  m_GameObject: {fileID: 9115114328488873834}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 3.68119, y: -15.6659, z: 0}
@@ -33,26 +33,32 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &65053796987883075
+--- !u!114 &9222136339649724649
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 881746266501223377}
+  m_GameObject: {fileID: 9115114328488873834}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a3db15673d3a4e642b42e7586ab96fd8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  audioSource: {fileID: 4158630730754205609}
+  yayClip: {fileID: 0}
+  crashClips:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
   totalCash: 0
---- !u!82 &4133200160203346874
+--- !u!82 &4158630730754205609
 AudioSource:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 881746266501223377}
+  m_GameObject: {fileID: 9115114328488873834}
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
