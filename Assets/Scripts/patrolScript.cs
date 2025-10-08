@@ -18,10 +18,14 @@ public class patrolScript : MonoBehaviour
         transform.position += transform.up * moveSpeed * Time.deltaTime;
 
         //go back when reaching movedistance
-        if (Vector3.Distance(transform.position, startPos) >= moveDistance)
+        if (moveDistance != 0)
         {
-            transform.Rotate(0f, 0f, 180f);
-            startPos = transform.position;
+            if (Vector3.Distance(transform.position, startPos) >= moveDistance)
+            {
+                transform.Rotate(0f, 0f, 180f);
+                startPos = transform.position;
+            }
         }
+        
     }
 }

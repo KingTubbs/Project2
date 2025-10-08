@@ -6,8 +6,11 @@ using System.Collections;
 
 public class PlayerCollision : MonoBehaviour
 {
+
     public SpriteRenderer standSprite;
     public GameObject nextLevelButton;
+
+    public ResultsScript resultsScript;
 
     public ParticleSystem explosionEffect;
 
@@ -74,6 +77,8 @@ public class PlayerCollision : MonoBehaviour
                 explosionEffect.Play();
             }
 
+            GameManager.Instance.PlayRandomCrash();
+
             StartCoroutine(SupplyLossCooldown());
             //starts the cooldown process
             //IEnumerator used for coroutines, 
@@ -85,10 +90,12 @@ public class PlayerCollision : MonoBehaviour
     {
         if (other.CompareTag("Pickup"))
         {
-            supplies++;
-            Debug.Log("Supplies:" + supplies);
-            Destroy(other.gameObject);
-
+            if (supplies < maxSupplies)
+            {
+                supplies++;
+                Debug.Log("Supplies:" + supplies);
+                Destroy(other.gameObject);
+            }
         }
 
         if (other.CompareTag("Goal"))
@@ -119,16 +126,21 @@ public class PlayerCollision : MonoBehaviour
 
     void UpdateStandSprite()
     {
-        int index = Mathf.Clamp(supplies, 0, maxSupplies);
-        standSprite.sprite = hotDogStandSprites[index];
+        if (standSprite.sprite != hotDogStandParkSprite)
+        {
+            int index = Mathf.Clamp(supplies, 0, maxSupplies);
+            standSprite.sprite = hotDogStandSprites[index];
+        }
+        
     }
 
 
     public void NextLevel()
     {
         Debug.Log("Next Level");
-        int nextSceneIndex = SceneManager.GetActiveScene().buildIndex + 1;
-        SceneManager.LoadScene(nextSceneIndex);
+        resultsScript.ShowResults(supplies);
+        standSprite.sprite = hotDogStandParkSprite;
+
     }
 
     private IEnumerator SupplyLossCooldown()
